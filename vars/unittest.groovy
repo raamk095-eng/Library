@@ -1,4 +1,4 @@
-def Unittest(){
+def Unittestmethod(){
 stage('unit test' ){
 echo "start the unit test"
 echo "mvn test"
